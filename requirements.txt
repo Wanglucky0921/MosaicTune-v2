@@ -1,0 +1,16 @@
+# Reference environment: Python 3.10. Install a compatible torch/vision pair
+# and full MMCV with compiled ops first (see README.md).
+torch==2.7.1
+torchvision==0.22.1
+mmengine==0.10.7
+mmcv==2.1.0
+mmsegmentation==1.2.2
+mmdet==3.3.0
+numpy==1.26.4
+scipy==1.15.3
+opencv-python==4.11.0.86
+Pillow>=9.2
+tifffile==2024.8.30
+ftfy>=6.1
+regex
+tensorboard>=2.12
