@@ -33,6 +33,8 @@ vis_data/
 *.tif
 *.tiff
 *.png
+# Only the rendered README comparison panels belong in Git.
+!/docs/results/oem-*.png
 *.jpg
 *.jpeg
 *.bmp

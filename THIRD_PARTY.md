@@ -11,3 +11,15 @@
 | 骨干权重 | 配置沿用原工程指定的 [Earth-Adapter 转换权重来源](https://huggingface.co/wsdwJohn1231/Earth-Adapter)。权重和各数据集均需另行获取。 |
 
 [Apache License 2.0 全文](LICENSES/Apache-2.0.txt) 供采用该许可证的组件使用。本目录未指定统一的项目许可证。上述 CrossEarth-Gate 本地版本中未找到顶层 LICENSE 或 COPYING 文件，公开分发前请确认相关上游代码的授权范围。
+
+## 分割示例
+
+README 中的影像与人工标注来自 Xia 等人的 [OpenEarthMap（WACV 2023）](https://zenodo.org/records/7223446)。下表按 [OpenEarthMap 的地区来源表](https://open-earth-map.org/attribution.html) 和[标注许可说明](https://open-earth-map.org/overview_oem) 列出署名与许可。
+
+| 样本 | 影像提供方 | 对比图许可 |
+| --- | --- | --- |
+| [ulaanbaatar_31](docs/results/oem-ulaanbaatar_31.png) | City of Ulaanbaatar and Asia Foundation，经 OpenAerialMap | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [baybay_53](docs/results/oem-baybay_53.png) | SkyEye，经 OpenAerialMap | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [slaskie_38](docs/results/oem-slaskie_38.png)、[podlaskie_4](docs/results/oem-podlaskie_4.png) | 波兰 Head Office of Geodesy and Cartography，经 LandCover.ai | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+
+制作对比图时，将完整影像缩小展示，按 OpenEarthMap 配色绘制人工标注和本项目模型的预测，并添加列标题和图例。表中许可仅适用于对应示例图。计算指标时使用原始分辨率的预测和标注。
